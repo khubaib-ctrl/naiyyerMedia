@@ -33,6 +33,23 @@ const defaultVideos = [
   },
 ];
 
+// Intrinsic pixel dimensions so next/image can preserve aspect ratio (avoids the
+// "width or height modified, but not the other" console warning). Display size is
+// controlled purely via CSS (w-[100px] h-auto).
+const clientLogos = [
+  { src: "/client logos/logo1.png", width: 500, height: 574 },
+  { src: "/client logos/logo2.png", width: 2084, height: 1251 },
+  { src: "/client logos/logo3.png", width: 540, height: 543 },
+  { src: "/client logos/logo4.png", width: 1218, height: 576 },
+  { src: "/client logos/logo5.png", width: 687, height: 695 },
+  { src: "/client logos/logo6.png", width: 1920, height: 1080 },
+  { src: "/client logos/logo7.png", width: 730, height: 727 },
+  { src: "/client logos/logo8.png", width: 500, height: 500 },
+  { src: "/client logos/logo9.png", width: 4501, height: 4501 },
+  { src: "/client logos/logo10.png", width: 1312, height: 1012 },
+  { src: "/client logos/logo11.png", width: 1159, height: 267 },
+];
+
 export default function Home() {
   const sectionRefs = useRef([
     useRef(null), // First section (hero)
@@ -76,240 +93,22 @@ export default function Home() {
       <section className="w-full bg-black py-10 flex justify-center items-center overflow-hidden">
         <div className="overflow-hidden w-11/12 max-w-screen-xl relative">
           <div className="flex whitespace-nowrap animate-marquee">
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo1.png"
-                alt="Logo 1"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo2.png"
-                alt="Logo 2"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo3.png"
-                alt="Logo 3"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo4.png"
-                alt="Logo 4"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo5.png"
-                alt="Logo 5"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo6.png"
-                alt="Logo 6"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo7.png"
-                alt="Logo 7"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo8.png"
-                alt="Logo 8"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo9.png"
-                alt="Logo 9"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo10.png"
-                alt="Logo 10"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo11.png"
-                alt="Logo 11"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo1.png"
-                alt="Logo 1"
-                width={100}
-                height={50}
-                decoding="async"
-                loading="lazy"
-                data-nimg="1"
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo2.png"
-                alt="Logo 2"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo3.png"
-                alt="Logo 3"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo4.png"
-                alt="Logo 4"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo5.png"
-                alt="Logo 5"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo6.png"
-                alt="Logo 6"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo7.png"
-                alt="Logo 7"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo8.png"
-                alt="Logo 8"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo9.png"
-                alt="Logo 9"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5">
-              <Image
-                src="/client logos/logo10.png"
-                alt="Logo 10"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
-            <div className="flex-shrink-0 mx-5 flex items-center justify-center">
-              <Image
-                src="/client logos/logo11.png"
-                alt="Logo 11"
-                width={100}
-                height={50}
-                className="h-auto object-contain"
-              />
-            </div>
+            {[...clientLogos, ...clientLogos].map((logo, index) => (
+              <div
+                key={index}
+                className="flex-shrink-0 mx-5 flex items-center justify-center"
+              >
+                <Image
+                  src={logo.src}
+                  alt={`Client logo ${(index % clientLogos.length) + 1}`}
+                  width={logo.width}
+                  height={logo.height}
+                  className="w-[100px] h-auto object-contain"
+                  decoding="async"
+                  loading="lazy"
+                />
+              </div>
+            ))}
           </div>
         </div>
 

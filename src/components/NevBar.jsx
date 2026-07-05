@@ -84,8 +84,9 @@ export default function Navbar() {
               <Image
                 src="/LogoV2.png"
                 alt="Logo"
-                width={40}
-                height={40}
+                width={458}
+                height={434}
+                className="w-10 h-auto"
                 priority
               />
             </Link>

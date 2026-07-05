@@ -6,7 +6,7 @@ export default function RootLayout({ children }) {
   return (
     
     <html lang="en">
-      <title>Neiyyer Media</title>
+      <title>Naiyyer Media</title>
       <link rel="icon" href="/favicon.ico"/> 
        <body>
        <NevBar />

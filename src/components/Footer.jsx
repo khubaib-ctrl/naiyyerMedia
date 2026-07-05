@@ -6,13 +6,13 @@ export default function Footer() {
   return (
     <div className="w-full px-6 sm:px-10 py-10 bg-gray-900 text-gray-300 flex flex-col items-center gap-4 text-center">
       {/* Logo */}
-      <div className="text-4xl sm:text-5xl font-bold text-white">
+      <div className="relative w-[400px] max-w-full aspect-[1001/153]">
         <Image
           src="/logo.png"
-          alt="Logo"
-          width={400}
-          height={100}
-          priority
+          alt="Naiyyer Media"
+          fill
+          sizes="(max-width: 448px) 100vw, 400px"
+          className="object-contain"
         />
       </div>
       
