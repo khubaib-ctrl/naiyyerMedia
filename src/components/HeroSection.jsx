@@ -186,16 +186,17 @@ const HeroSection = ({ scrollToNextSection, forwardedRef }) => {
         transition={{ duration: 1.5 }}
         className="z-10"
       >
-        <Image
-          src="/logo.png"
-          alt="Hero Image"
-          width={600}
-          height={600}
-          className=" w-[300px] sm:w-[275px] md:w-[325px] lg:w-[400px] h-auto"
-          decoding="async"
-          priority
-          data-nimg="1"
-        />
+        <div className="relative w-[300px] sm:w-[275px] md:w-[325px] lg:w-[400px] aspect-[1001/153]">
+          <Image
+            src="/logo.png"
+            alt="Naiyyer Media"
+            fill
+            sizes="(min-width: 1024px) 400px, (min-width: 768px) 325px, (min-width: 640px) 275px, 300px"
+            className="object-contain"
+            decoding="async"
+            priority
+          />
+        </div>
       </motion.div>
 
       {/* Scroll Down Button */}
